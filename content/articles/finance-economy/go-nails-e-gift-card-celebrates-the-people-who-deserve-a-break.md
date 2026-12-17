@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-celebrates-the-people-who-deserve-a-break"
 excerpt: "Some people simply deserve a break, and beauty and self-care make that break a present."
 category: "finance-economy"
 date: "2026-12-17"
-coverImage: "/images/go-nails-e-gift-card-b2c.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 imageCredit: "Image: Go Nails"
 ---

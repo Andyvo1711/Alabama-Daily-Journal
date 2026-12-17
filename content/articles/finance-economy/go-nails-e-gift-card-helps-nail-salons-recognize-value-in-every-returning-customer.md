@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-helps-nail-salons-recognize-value-in-every-returning
 excerpt: "Digital gift cards give customers a reason to come back and give nail salons early cash, organic referrals and round-the-clock sales."
 category: "finance-economy"
 date: "2026-11-23"
-coverImage: "/images/go-nails-e-gift-card-b2b.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 imageCredit: "Image: Go Nails"
 ---
