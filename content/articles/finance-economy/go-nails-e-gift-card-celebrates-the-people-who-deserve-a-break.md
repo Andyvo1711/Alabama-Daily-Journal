@@ -15,6 +15,8 @@ Choosing it is not easy when they already seem well supplied.
 
 The Go Nails E-Gift Card, a digital gift card for nail salons, gives them the rest they may not buy themselves.
 
+Holiday gifting does not have to begin in December. An idea saved today can be ready when the season comes.
+
 ## Well-Deserved Downtime
 
 Sinking into a chair for a pedicure or enjoying a fresh manicure is a comforting reward.
