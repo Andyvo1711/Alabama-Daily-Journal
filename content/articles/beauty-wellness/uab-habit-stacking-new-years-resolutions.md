@@ -5,7 +5,7 @@ excerpt: "Linking new behaviors to existing routines may reduce decision fatigue
 category: "beauty-wellness"
 date: "2026-12-22"
 coverImage: "/images/uab-habit-stacking-new-years-resolutions.jpg"
-featured: true
+featured: false
 imageCredit: "Photo: UAB"
 ---
 
